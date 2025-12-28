@@ -1,0 +1,27 @@
+.toggle-buttons {
+  /* Position */
+  display: flex;
+  align-items: center;
+}
+
+.toggle-buttons button {
+  margin-right: 12px;
+  border: none;
+  background-color: transparent;
+}
+
+.toggle-buttons button:last-child {
+  margin-right: 0px;
+}
+
+.toggle-buttons button input {
+display: none;
+}
+
+.snow-icon {
+  color: var(--icon_color);
+}
+
+.icon-color {
+  color: var(--icon_color);
+}

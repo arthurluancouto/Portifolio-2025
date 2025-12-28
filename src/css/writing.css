@@ -1,0 +1,47 @@
+.writing-conteiner {
+    position: relative;
+    height: 100dvh;
+    width: 100dvw;
+}
+
+.writing-conteiner > div {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    width: 50%;
+    height: auto;
+}
+
+
+.writing-hero-section {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    color: var(--text_color);
+    margin-top: 50px;
+}
+
+.writing-title h1 {
+    color: var(--span_color);
+    padding-bottom: 7px;
+}
+.writing-list {
+margin-top: 50px;
+}
+
+.writing-list p {
+    padding-bottom: 15px;
+}
+
+.writing-list > ul {
+    list-style-position: inside;
+}
+
+.writing-list-ul li {
+    font-size: 18px;
+    padding-bottom: 10px;
+}
+
+.writing-list-ul li a {
+    color: var(--span_color);
+}

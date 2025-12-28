@@ -1,0 +1,50 @@
+.pixelify-font {
+  font-family: var(--pixelify_font)
+}
+
+.home-main {
+  /* Position */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--text_color);
+}
+
+.home-main main {
+  max-width: 640px;
+  margin-top: 120px;
+  padding: 0px 16px;
+}
+
+.home-main main div {
+  margin-bottom: 70px;
+}
+
+.star-icon {
+  color: var(--star_icon_color);
+}
+
+.main-title h2 {
+ color: #A1A1A1;
+  font-weight: 400;
+  margin-top: 20px;
+}
+
+.main-title span {
+  color: var(--span_color);
+  font-size: 32px;
+}
+
+.home-main-text p {
+  line-height: 1.5;
+  font-size: 18px;
+}
+
+.home-main-text p:last-child {
+  margin-top: 24px;
+}
+
+.home-main-text p span {
+  color: var(--span_color);
+}

@@ -1,0 +1,29 @@
+.project-card {
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+  padding: 0px 16px 36px 16px;
+}
+
+.project-card-content {
+    text-decoration: none;
+}
+
+.project-card-content img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.project-card-info h2 {
+  font-family: var(--pixelify_font);
+  color: var(--span_color);
+}
+
+.project-card-info h2:hover {
+    text-decoration: underline;
+}
+
+.project-card-info p {
+  color: var(--text_color);
+}

@@ -1,0 +1,22 @@
+.header {
+  /* Position */
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding: 24px;
+}
+
+.header-nav a {
+  color: gray;
+  margin-right: 12px;
+  text-decoration: none;
+}
+
+.header-nav a span{
+  color: #A1A1A1;
+}
+
+.header-nav a span:hover {
+  color: var(--span_color);
+}
+

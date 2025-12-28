@@ -1,0 +1,16 @@
+:root {
+  --text_color: #3b3b3b;
+  --span_color: #000;
+  --background_color: #fff;
+  --star_icon_color: #000;
+
+  --pixelify_font: "Pixelify Sans", sans-serif;
+  --icon_color: #a1a1a1;
+}
+
+[data-theme="dark"] {
+  --text_color: #aecbcc;
+  --span_color: #fff;
+  --background_color: #111112;
+  --star_icon_color: #fff;
+}
